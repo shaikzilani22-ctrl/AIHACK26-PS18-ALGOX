@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local configuration and editor/OS files
+.env
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Downloaded/raw and generated datasets
+data/raw/
+data/processed/
+data/external/
+data/history.sqlite3
+
+# Model training checkpoints and experiment output
+models/weights/
+models/checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# Notebook runtime state
+.ipynb_checkpoints/

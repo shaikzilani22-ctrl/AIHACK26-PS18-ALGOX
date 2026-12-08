@@ -1,0 +1,17 @@
+# Python 3.11; direct runtime and development dependencies are pinned.
+torch==2.5.1
+torchvision==0.20.1
+numpy==1.26.4
+Pillow==11.0.0
+PyYAML==6.0.2
+python-dotenv==1.0.1
+gradio==5.9.1
+onnx==1.17.0
+onnxruntime==1.20.1
+grad-cam==1.5.4
+scikit-learn==1.5.2
+pandas==2.2.3
+opencv-python-headless==4.10.0.84
+matplotlib==3.9.3
+tqdm==4.67.1
+pytest==8.3.4

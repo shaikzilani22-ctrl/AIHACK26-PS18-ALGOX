@@ -1,0 +1,25 @@
+# Dataset-specific class-name aliases will be verified and filled in Phase 2.
+# Keep canonical class IDs stable: they are used by models and the knowledge base.
+crops:
+  - tomato
+  - potato
+  - bell_pepper
+
+crops_display:
+  tomato: Tomato
+  potato: Potato
+  bell_pepper: Bell Pepper
+
+# Maps canonical crop/disease IDs to source dataset class names.
+# Values are intentionally empty until confirmed against the downloaded
+# PlantVillage and PlantDoc metadata; do not infer a match from similar names.
+class_mappings:
+  plantvillage: {}
+  plantdoc: {}
+
+special_classes:
+  healthy: healthy
+  not_a_leaf: not_a_leaf
+
+leaf_gate:
+  confidence_threshold: 0.6

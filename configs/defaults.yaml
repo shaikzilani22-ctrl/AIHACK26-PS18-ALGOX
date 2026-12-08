@@ -1,0 +1,16 @@
+data:
+  image_size: 224
+  samples_per_class: 400
+  plantdoc_training_fraction: 0.2
+  random_seed: 42
+
+training:
+  batch_size: 16
+  stage1_epochs: 5
+  stage2_epochs: 10
+  stage1_learning_rate: 0.001
+  stage2_learning_rate: 0.0001
+  num_workers: 0
+
+evaluation:
+  latency_runs: 100
